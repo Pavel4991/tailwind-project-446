@@ -1,0 +1,31 @@
+{
+  "name": "tailwind-project-446",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "[![hexlet-check](https://github.com/Pavel4991/tailwind-project-446/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Pavel4991/tailwind-project-446/actions)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pavel4991/tailwind-project-446.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pavel4991/tailwind-project-446/issues"
+  },
+  "homepage": "https://github.com/Pavel4991/tailwind-project-446#readme",
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
